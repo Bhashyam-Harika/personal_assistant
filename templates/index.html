@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My AI Assistant | Smart Chat</title>
+
+    <meta name="description"
+          content="Your personal AI assistant for learning, coding and everyday questions.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Main Application -->
+    <div class="app-container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+                <h2>✦ My AI Assistant</h2>
+            </div>
+
+            <!-- New Chat -->
+            <button class="new-chat-btn" id="newChatBtn">
+                <span>＋</span> New Chat
+            </button>
+
+            <!-- Chat History -->
+            <div class="chat-history">
+
+                <h3>YOUR CONVERSATIONS</h3>
+
+                <div id="historyList">
+
+                    <p class="empty-history">
+                        Your conversations will appear here.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Sidebar Bottom -->
+            <div class="sidebar-footer">
+
+                <button id="themeToggle">
+                    🌙 Toggle Theme
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CHAT ================= -->
+
+        <main class="chat-main">
+
+            <!-- Header -->
+            <header class="chat-header">
+
+                <div>
+                    <h2>AI Chat Assistant</h2>
+
+                    <p>
+                        <span>●</span>
+                        Your intelligent companion
+                    </p>
+                </div>
+
+            </header>
+
+
+            <!-- Chat Messages -->
+            <section class="chat-messages"
+                     id="chatMessages"
+                     aria-live="polite">
+
+                <!-- Welcome Screen -->
+                <div class="welcome-screen"
+                     id="welcomeScreen">
+
+                    <div class="welcome-icon">
+                        ✨
+                    </div>
+
+                    <h1>Hello, Welcome!</h1>
+
+                    <h2>What would you like to explore today?</h2>
+
+                    <p>
+                        I'm your personal AI assistant.
+                        Ask me questions, learn something new,
+                        explore ideas or get help with coding.
+                    </p>
+
+
+                    <!-- Suggested Questions -->
+                    <div class="suggestions">
+
+                        <button class="suggestion-btn"
+                                type="button">
+                            <span>💻</span>
+                            <strong>Learn Programming</strong>
+                            <small>Explore Python and coding</small>
+                        </button>
+
+                        <button class="suggestion-btn"
+                                type="button">
+                            <span>🧠</span>
+                            <strong>Explore AI</strong>
+                            <small>Discover artificial intelligence</small>
+                        </button>
+
+                        <button class="suggestion-btn"
+                                type="button">
+                            <span>💡</span>
+                            <strong>Creative Ideas</strong>
+                            <small>Get new project ideas</small>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= INPUT AREA ================= -->
+
+            <footer class="chat-input-area">
+
+                <div class="input-container">
+
+                    <textarea
+                        id="userInput"
+                        placeholder="Ask me anything..."
+                        rows="1"
+                        aria-label="Type your message">
+                    </textarea>
+
+                    <button id="sendBtn"
+                            type="button"
+                            aria-label="Send message">
+                        ➤
+                    </button>
+
+                </div>
+
+                <p class="input-note">
+                    ✦ Powered by AI | Think, Ask and Explore
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript Connection -->
+    <script
+        src="{{ url_for('static', filename='script.js') }}"
+        defer>
+    </script>
+
+</body>
+
+</html>
